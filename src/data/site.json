@@ -1,0 +1,71 @@
+{
+  "company": {
+    "name": "Software Consulting Services",
+    "tagline": "Innovation. Longevity. Service.",
+    "description": "SCS has been in the business of providing the newspaper industry with complete publishing, digital asset management and advertising systems for more than 30 years. We build software for the Free Press.",
+    "phone": "(610) 746-7700",
+    "email": "kurt@newspapersystems.com",
+    "address": "252 Brodhead Road, Suite 400, Bethlehem, PA 18017",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1768939997/auto-site-builder/Newspaper%20corporate%20and%20group%20advertising%20system%20solutions/image_0.png",
+    "primaryColor": "#1e40af",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "SCS builds trusted systems.",
+    "subheadline": "We build software for the Free Press.",
+    "cta": {
+      "label": "GET IN TOUCH WITH US",
+      "href": "https://www.newspapersystems.com/"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://plus.unsplash.com/premium_photo-1714674731944-1b507ab4ea11?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8Y3JlYXRpdmUlMjBzdHVkaW8lMjBkZXNpZ24lMjBhZ2VuY3l8ZW58MHwwfHx8MTc2ODk0MDAxOHww&ixlib=rb-4.1.0&q=80&w=1080"
+  },
+  "sections": {
+    "about": {
+      "headline": "About SCS",
+      "content": "SCS has been in the business of providing the newspaper industry with complete publishing, digital asset management and advertising systems for more than 30 years. Our software is used at 540+ physical locations every day, producing 16,300+ publications worldwide across 12 countries. We maintain a 100% customer satisfaction rating.",
+      "image": "https://plus.unsplash.com/premium_photo-1675195899685-b77874daecbe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8YXJ0JTIwc3R1ZGlvJTIwd29ya3NwYWNlfGVufDB8MHx8fDE3Njg5NDAwMTh8MA&ixlib=rb-4.1.0&q=80&w=1080"
+    },
+    "services": {
+      "headline": "Our Products"
+    },
+    "team": {
+      "headline": "Our Team"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      }
+    ],
+    "ctaButton": {
+      "label": "CALL US TODAY!",
+      "href": "/about"
+    }
+  },
+  "footer": {
+    "copyright": "Copyright 2026 Software Consulting Services, LLC",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "SCS builds trusted systems.",
+    "description": "SCS has been in the business of providing the newspaper industry with complete publishing, digital asset management and advertising systems for more than 30 years."
+  }
+}
